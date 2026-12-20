@@ -1,0 +1,27 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: nt
+      POSTGRES_USER: nt
+      POSTGRES_PASSWORD: nt_demo_only
+    ports:
+      - "5432:5432"
+    volumes:
+      - nt_pg:/var/lib/postgresql/data
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://nt:nt_demo_only@postgres:5432/nt
+      REDIS_URL: redis://redis:6379/0
+    ports:
+      - "8000:8000"
+    depends_on:
+      - postgres
+      - redis
+volumes:
+  nt_pg:

@@ -1,0 +1,802 @@
+[
+  {
+    "customer_id": "customer-001",
+    "provider": "DEMO_CIBIL",
+    "score": 612,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-002",
+    "provider": "DEMO_CIBIL",
+    "score": 720,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-003",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-004",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-005",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-006",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-007",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-008",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-009",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-010",
+    "provider": "DEMO_CIBIL",
+    "score": 612,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-011",
+    "provider": "DEMO_CIBIL",
+    "score": 612,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-012",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-013",
+    "provider": "DEMO_CIBIL",
+    "score": 650,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-014",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-015",
+    "provider": "DEMO_CIBIL",
+    "score": 650,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-016",
+    "provider": "DEMO_CIBIL",
+    "score": 720,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-017",
+    "provider": "DEMO_CIBIL",
+    "score": 650,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-018",
+    "provider": "DEMO_CIBIL",
+    "score": 650,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-019",
+    "provider": "DEMO_CIBIL",
+    "score": 720,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-020",
+    "provider": "DEMO_CIBIL",
+    "score": 612,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-021",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-022",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-023",
+    "provider": "DEMO_CIBIL",
+    "score": 612,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-024",
+    "provider": "DEMO_CIBIL",
+    "score": 720,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-025",
+    "provider": "DEMO_CIBIL",
+    "score": 650,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-026",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-027",
+    "provider": "DEMO_CIBIL",
+    "score": 612,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-028",
+    "provider": "DEMO_CIBIL",
+    "score": 650,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-029",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-030",
+    "provider": "DEMO_CIBIL",
+    "score": 612,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-031",
+    "provider": "DEMO_CIBIL",
+    "score": 720,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-032",
+    "provider": "DEMO_CIBIL",
+    "score": 612,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-033",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-034",
+    "provider": "DEMO_CIBIL",
+    "score": 650,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-035",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-036",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-037",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-038",
+    "provider": "DEMO_CIBIL",
+    "score": 720,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-039",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-040",
+    "provider": "DEMO_CIBIL",
+    "score": 650,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-041",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-042",
+    "provider": "DEMO_CIBIL",
+    "score": 720,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-043",
+    "provider": "DEMO_CIBIL",
+    "score": 612,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-044",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-045",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-046",
+    "provider": "DEMO_CIBIL",
+    "score": 650,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-047",
+    "provider": "DEMO_CIBIL",
+    "score": 612,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-048",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-049",
+    "provider": "DEMO_CIBIL",
+    "score": 612,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-050",
+    "provider": "DEMO_CIBIL",
+    "score": 720,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-051",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-052",
+    "provider": "DEMO_CIBIL",
+    "score": 720,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-053",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-054",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-055",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-056",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-057",
+    "provider": "DEMO_CIBIL",
+    "score": 612,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-058",
+    "provider": "DEMO_CIBIL",
+    "score": 720,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-059",
+    "provider": "DEMO_CIBIL",
+    "score": 720,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-060",
+    "provider": "DEMO_CIBIL",
+    "score": 650,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-061",
+    "provider": "DEMO_CIBIL",
+    "score": 720,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-062",
+    "provider": "DEMO_CIBIL",
+    "score": 612,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-063",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-064",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-065",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-066",
+    "provider": "DEMO_CIBIL",
+    "score": 612,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-067",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-068",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-069",
+    "provider": "DEMO_CIBIL",
+    "score": 612,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-070",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-071",
+    "provider": "DEMO_CIBIL",
+    "score": 612,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-072",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-073",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-074",
+    "provider": "DEMO_CIBIL",
+    "score": 650,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-075",
+    "provider": "DEMO_CIBIL",
+    "score": 650,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-076",
+    "provider": "DEMO_CIBIL",
+    "score": 720,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-077",
+    "provider": "DEMO_CIBIL",
+    "score": 650,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-078",
+    "provider": "DEMO_CIBIL",
+    "score": 650,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-079",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-080",
+    "provider": "DEMO_CIBIL",
+    "score": 612,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-081",
+    "provider": "DEMO_CIBIL",
+    "score": 612,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-082",
+    "provider": "DEMO_CIBIL",
+    "score": 720,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-083",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-084",
+    "provider": "DEMO_CIBIL",
+    "score": 720,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-085",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-086",
+    "provider": "DEMO_CIBIL",
+    "score": 720,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-087",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-088",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-089",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-090",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-091",
+    "provider": "DEMO_CIBIL",
+    "score": 612,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-092",
+    "provider": "DEMO_CIBIL",
+    "score": 650,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-093",
+    "provider": "DEMO_CIBIL",
+    "score": 720,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-094",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-095",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-096",
+    "provider": "DEMO_CIBIL",
+    "score": 650,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-097",
+    "provider": "DEMO_CIBIL",
+    "score": 650,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-098",
+    "provider": "DEMO_CIBIL",
+    "score": null,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-099",
+    "provider": "DEMO_CIBIL",
+    "score": 780,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  },
+  {
+    "customer_id": "customer-100",
+    "provider": "DEMO_CIBIL",
+    "score": 612,
+    "status": "DEMO_ONLY",
+    "retrieved_at": "2026-12-15",
+    "disclaimer": "Fictional demonstration score; not an actual bureau report."
+  }
+]

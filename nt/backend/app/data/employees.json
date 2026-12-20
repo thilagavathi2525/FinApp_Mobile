@@ -1,0 +1,20 @@
+[
+  {
+    "id": "employee-1",
+    "name": "Nagendran G",
+    "role": "OWNER",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "employee-2",
+    "name": "Anitha R",
+    "role": "ADMIN",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "employee-3",
+    "name": "Manoj T",
+    "role": "COLLECTION_AGENT",
+    "status": "ACTIVE"
+  }
+]

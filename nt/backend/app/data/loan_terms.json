@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "term-001",
+    "loan_id": "loan-001",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-002",
+    "loan_id": "loan-002",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-003",
+    "loan_id": "loan-003",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-004",
+    "loan_id": "loan-004",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-005",
+    "loan_id": "loan-005",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-006",
+    "loan_id": "loan-006",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-007",
+    "loan_id": "loan-007",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-008",
+    "loan_id": "loan-008",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-009",
+    "loan_id": "loan-009",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-010",
+    "loan_id": "loan-010",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-011",
+    "loan_id": "loan-011",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-012",
+    "loan_id": "loan-012",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-013",
+    "loan_id": "loan-013",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-014",
+    "loan_id": "loan-014",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-015",
+    "loan_id": "loan-015",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-016",
+    "loan_id": "loan-016",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-017",
+    "loan_id": "loan-017",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-018",
+    "loan_id": "loan-018",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-019",
+    "loan_id": "loan-019",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-020",
+    "loan_id": "loan-020",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-021",
+    "loan_id": "loan-021",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-022",
+    "loan_id": "loan-022",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-023",
+    "loan_id": "loan-023",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-024",
+    "loan_id": "loan-024",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-025",
+    "loan_id": "loan-025",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-026",
+    "loan_id": "loan-026",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-027",
+    "loan_id": "loan-027",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-028",
+    "loan_id": "loan-028",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-029",
+    "loan_id": "loan-029",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-030",
+    "loan_id": "loan-030",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-031",
+    "loan_id": "loan-031",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-032",
+    "loan_id": "loan-032",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-033",
+    "loan_id": "loan-033",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-034",
+    "loan_id": "loan-034",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-035",
+    "loan_id": "loan-035",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-036",
+    "loan_id": "loan-036",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-037",
+    "loan_id": "loan-037",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-038",
+    "loan_id": "loan-038",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-039",
+    "loan_id": "loan-039",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-040",
+    "loan_id": "loan-040",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-041",
+    "loan_id": "loan-041",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-042",
+    "loan_id": "loan-042",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-043",
+    "loan_id": "loan-043",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-044",
+    "loan_id": "loan-044",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-045",
+    "loan_id": "loan-045",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-046",
+    "loan_id": "loan-046",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-047",
+    "loan_id": "loan-047",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-048",
+    "loan_id": "loan-048",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-049",
+    "loan_id": "loan-049",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-050",
+    "loan_id": "loan-050",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-051",
+    "loan_id": "loan-051",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-052",
+    "loan_id": "loan-052",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-053",
+    "loan_id": "loan-053",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-054",
+    "loan_id": "loan-054",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-055",
+    "loan_id": "loan-055",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-056",
+    "loan_id": "loan-056",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-057",
+    "loan_id": "loan-057",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-058",
+    "loan_id": "loan-058",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-059",
+    "loan_id": "loan-059",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-060",
+    "loan_id": "loan-060",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-061",
+    "loan_id": "loan-061",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-062",
+    "loan_id": "loan-062",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-063",
+    "loan_id": "loan-063",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-064",
+    "loan_id": "loan-064",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-065",
+    "loan_id": "loan-065",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-066",
+    "loan_id": "loan-066",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-067",
+    "loan_id": "loan-067",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-068",
+    "loan_id": "loan-068",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-069",
+    "loan_id": "loan-069",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-070",
+    "loan_id": "loan-070",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-071",
+    "loan_id": "loan-071",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-072",
+    "loan_id": "loan-072",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-073",
+    "loan_id": "loan-073",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-074",
+    "loan_id": "loan-074",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-075",
+    "loan_id": "loan-075",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-076",
+    "loan_id": "loan-076",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-077",
+    "loan_id": "loan-077",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-078",
+    "loan_id": "loan-078",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-079",
+    "loan_id": "loan-079",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-080",
+    "loan_id": "loan-080",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-081",
+    "loan_id": "loan-081",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-082",
+    "loan_id": "loan-082",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-083",
+    "loan_id": "loan-083",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-084",
+    "loan_id": "loan-084",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-085",
+    "loan_id": "loan-085",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-086",
+    "loan_id": "loan-086",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-087",
+    "loan_id": "loan-087",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-088",
+    "loan_id": "loan-088",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-089",
+    "loan_id": "loan-089",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-090",
+    "loan_id": "loan-090",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-091",
+    "loan_id": "loan-091",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-092",
+    "loan_id": "loan-092",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-093",
+    "loan_id": "loan-093",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-094",
+    "loan_id": "loan-094",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-095",
+    "loan_id": "loan-095",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-096",
+    "loan_id": "loan-096",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-097",
+    "loan_id": "loan-097",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-098",
+    "loan_id": "loan-098",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-099",
+    "loan_id": "loan-099",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-100",
+    "loan_id": "loan-100",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-101",
+    "loan_id": "loan-101",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-102",
+    "loan_id": "loan-102",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-103",
+    "loan_id": "loan-103",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-104",
+    "loan_id": "loan-104",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-105",
+    "loan_id": "loan-105",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-106",
+    "loan_id": "loan-106",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-107",
+    "loan_id": "loan-107",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-108",
+    "loan_id": "loan-108",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-109",
+    "loan_id": "loan-109",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-110",
+    "loan_id": "loan-110",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-111",
+    "loan_id": "loan-111",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-112",
+    "loan_id": "loan-112",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-113",
+    "loan_id": "loan-113",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-114",
+    "loan_id": "loan-114",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-115",
+    "loan_id": "loan-115",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-116",
+    "loan_id": "loan-116",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-117",
+    "loan_id": "loan-117",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-118",
+    "loan_id": "loan-118",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-119",
+    "loan_id": "loan-119",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-120",
+    "loan_id": "loan-120",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-121",
+    "loan_id": "loan-121",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-122",
+    "loan_id": "loan-122",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-123",
+    "loan_id": "loan-123",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-124",
+    "loan_id": "loan-124",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-125",
+    "loan_id": "loan-125",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-126",
+    "loan_id": "loan-126",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-127",
+    "loan_id": "loan-127",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-128",
+    "loan_id": "loan-128",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-129",
+    "loan_id": "loan-129",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-130",
+    "loan_id": "loan-130",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-131",
+    "loan_id": "loan-131",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-132",
+    "loan_id": "loan-132",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-133",
+    "loan_id": "loan-133",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-134",
+    "loan_id": "loan-134",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-135",
+    "loan_id": "loan-135",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-136",
+    "loan_id": "loan-136",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-137",
+    "loan_id": "loan-137",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-138",
+    "loan_id": "loan-138",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-139",
+    "loan_id": "loan-139",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-140",
+    "loan_id": "loan-140",
+    "principal": "200000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-141",
+    "loan_id": "loan-141",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-142",
+    "loan_id": "loan-142",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-143",
+    "loan_id": "loan-143",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-144",
+    "loan_id": "loan-144",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-145",
+    "loan_id": "loan-145",
+    "principal": "100000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-146",
+    "loan_id": "loan-146",
+    "principal": "150000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-147",
+    "loan_id": "loan-147",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-148",
+    "loan_id": "loan-148",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-149",
+    "loan_id": "loan-149",
+    "principal": "80000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  },
+  {
+    "id": "term-150",
+    "loan_id": "loan-150",
+    "principal": "50000.00",
+    "frequency": "MONTHLY",
+    "installment_count": 10,
+    "policy_version": "principal-only-v1"
+  }
+]

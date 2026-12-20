@@ -1,0 +1,9 @@
+[
+  {
+    "id": "product-1",
+    "code": "DEMO-FREE",
+    "name": "Interest-free Demo Loan",
+    "frequency": "MONTHLY",
+    "active": true
+  }
+]

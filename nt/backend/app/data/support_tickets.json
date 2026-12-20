@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ticket-eab8cd54-1cd0-45d4-9480-f1640e5ea66c",
+    "tenant_id": "tenant-nt",
+    "title": "Test",
+    "category": "General support",
+    "description": "Test ticket",
+    "priority": "MEDIUM",
+    "status": "OPEN",
+    "created_by": "Demo User",
+    "messages": []
+  },
+  {
+    "id": "ticket-bf1e7df7-b2f5-424a-8940-b45b91c356d9",
+    "tenant_id": "tenant-nt",
+    "title": "Test",
+    "category": "General support",
+    "description": "Test ticket",
+    "priority": "MEDIUM",
+    "status": "OPEN",
+    "created_by": "Demo User",
+    "messages": []
+  }
+]

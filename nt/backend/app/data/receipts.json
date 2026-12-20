@@ -1,0 +1,142 @@
+[
+  {
+    "id": "receipt-001",
+    "repayment_id": "repayment-0001",
+    "number": "NT-RCPT-2026001",
+    "issued_at": "2026-12-17T10:00:00Z",
+    "status": "ISSUED"
+  },
+  {
+    "id": "receipt-002",
+    "repayment_id": "repayment-0002",
+    "number": "NT-RCPT-2026002",
+    "issued_at": "2026-12-17T10:00:00Z",
+    "status": "ISSUED"
+  },
+  {
+    "id": "receipt-003",
+    "repayment_id": "repayment-0003",
+    "number": "NT-RCPT-2026003",
+    "issued_at": "2026-12-17T10:00:00Z",
+    "status": "ISSUED"
+  },
+  {
+    "id": "receipt-004",
+    "repayment_id": "repayment-0004",
+    "number": "NT-RCPT-2026004",
+    "issued_at": "2026-12-17T10:00:00Z",
+    "status": "ISSUED"
+  },
+  {
+    "id": "receipt-005",
+    "repayment_id": "repayment-0005",
+    "number": "NT-RCPT-2026005",
+    "issued_at": "2026-12-17T10:00:00Z",
+    "status": "ISSUED"
+  },
+  {
+    "id": "receipt-006",
+    "repayment_id": "repayment-0006",
+    "number": "NT-RCPT-2026006",
+    "issued_at": "2026-12-17T10:00:00Z",
+    "status": "ISSUED"
+  },
+  {
+    "id": "receipt-007",
+    "repayment_id": "repayment-0007",
+    "number": "NT-RCPT-2026007",
+    "issued_at": "2026-12-17T10:00:00Z",
+    "status": "ISSUED"
+  },
+  {
+    "id": "receipt-008",
+    "repayment_id": "repayment-0008",
+    "number": "NT-RCPT-2026008",
+    "issued_at": "2026-12-17T10:00:00Z",
+    "status": "ISSUED"
+  },
+  {
+    "id": "receipt-009",
+    "repayment_id": "repayment-0009",
+    "number": "NT-RCPT-2026009",
+    "issued_at": "2026-12-17T10:00:00Z",
+    "status": "ISSUED"
+  },
+  {
+    "id": "receipt-010",
+    "repayment_id": "repayment-0010",
+    "number": "NT-RCPT-2026010",
+    "issued_at": "2026-12-17T10:00:00Z",
+    "status": "ISSUED"
+  },
+  {
+    "id": "receipt-011",
+    "repayment_id": "repayment-0011",
+    "number": "NT-RCPT-2026011",
+    "issued_at": "2026-12-17T10:00:00Z",
+    "status": "ISSUED"
+  },
+  {
+    "id": "receipt-012",
+    "repayment_id": "repayment-0012",
+    "number": "NT-RCPT-2026012",
+    "issued_at": "2026-12-17T10:00:00Z",
+    "status": "ISSUED"
+  },
+  {
+    "id": "receipt-013",
+    "repayment_id": "repayment-0013",
+    "number": "NT-RCPT-2026013",
+    "issued_at": "2026-12-17T10:00:00Z",
+    "status": "ISSUED"
+  },
+  {
+    "id": "receipt-014",
+    "repayment_id": "repayment-0014",
+    "number": "NT-RCPT-2026014",
+    "issued_at": "2026-12-17T10:00:00Z",
+    "status": "ISSUED"
+  },
+  {
+    "id": "receipt-015",
+    "repayment_id": "repayment-0015",
+    "number": "NT-RCPT-2026015",
+    "issued_at": "2026-12-17T10:00:00Z",
+    "status": "ISSUED"
+  },
+  {
+    "id": "receipt-016",
+    "repayment_id": "repayment-0016",
+    "number": "NT-RCPT-2026016",
+    "issued_at": "2026-12-17T10:00:00Z",
+    "status": "ISSUED"
+  },
+  {
+    "id": "receipt-017",
+    "repayment_id": "repayment-0017",
+    "number": "NT-RCPT-2026017",
+    "issued_at": "2026-12-17T10:00:00Z",
+    "status": "ISSUED"
+  },
+  {
+    "id": "receipt-018",
+    "repayment_id": "repayment-0018",
+    "number": "NT-RCPT-2026018",
+    "issued_at": "2026-12-17T10:00:00Z",
+    "status": "ISSUED"
+  },
+  {
+    "id": "receipt-019",
+    "repayment_id": "repayment-0019",
+    "number": "NT-RCPT-2026019",
+    "issued_at": "2026-12-17T10:00:00Z",
+    "status": "ISSUED"
+  },
+  {
+    "id": "receipt-020",
+    "repayment_id": "repayment-0020",
+    "number": "NT-RCPT-2026020",
+    "issued_at": "2026-12-17T10:00:00Z",
+    "status": "ISSUED"
+  }
+]

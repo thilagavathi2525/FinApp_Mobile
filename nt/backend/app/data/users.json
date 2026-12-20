@@ -1,0 +1,24 @@
+[
+  {
+    "id": "member-superadmin",
+    "username": "superadmin@nt.demo",
+    "role": "SUPER_ADMIN",
+    "name": "Platform Super Admin",
+    "tenant_id": "platform"
+  },
+  {
+    "id": "member-owner",
+    "username": "admin@nt.demo",
+    "role": "ADMIN",
+    "name": "Anitha R",
+    "tenant_id": "tenant-nt"
+  },
+  {
+    "id": "member-ta",
+    "username": "ta@nt.demo",
+    "role": "TRAVEL_AGENT",
+    "name": "Manoj T",
+    "tenant_id": "tenant-nt",
+    "agent_id": "ta-001"
+  }
+]

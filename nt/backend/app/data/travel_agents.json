@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ta-001",
+    "tenant_id": "tenant-nt",
+    "name": "Manoj T",
+    "mobile": "9876500001",
+    "area": "North Chennai",
+    "daily_target": "50000.00",
+    "status": "ACTIVE",
+    "rating": 4.2
+  },
+  {
+    "id": "ta-002",
+    "tenant_id": "tenant-nt",
+    "name": "Priya S",
+    "mobile": "9876500002",
+    "area": "South Chennai",
+    "daily_target": "45000.00",
+    "status": "ACTIVE",
+    "rating": 4.0
+  }
+]

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "task-001",
+    "customer_id": "customer-001",
+    "loan_id": "loan-001",
+    "type": "OVERDUE_FOLLOWUP",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-1"
+  },
+  {
+    "id": "task-002",
+    "customer_id": "customer-002",
+    "loan_id": "loan-002",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-2"
+  },
+  {
+    "id": "task-003",
+    "customer_id": "customer-003",
+    "loan_id": "loan-003",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-3"
+  },
+  {
+    "id": "task-004",
+    "customer_id": "customer-004",
+    "loan_id": "loan-004",
+    "type": "OVERDUE_FOLLOWUP",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-4"
+  },
+  {
+    "id": "task-005",
+    "customer_id": "customer-005",
+    "loan_id": "loan-005",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-5"
+  },
+  {
+    "id": "task-006",
+    "customer_id": "customer-006",
+    "loan_id": "loan-006",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-6"
+  },
+  {
+    "id": "task-007",
+    "customer_id": "customer-007",
+    "loan_id": "loan-007",
+    "type": "OVERDUE_FOLLOWUP",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-7"
+  },
+  {
+    "id": "task-008",
+    "customer_id": "customer-008",
+    "loan_id": "loan-008",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-8"
+  },
+  {
+    "id": "task-009",
+    "customer_id": "customer-009",
+    "loan_id": "loan-009",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-9"
+  },
+  {
+    "id": "task-010",
+    "customer_id": "customer-010",
+    "loan_id": "loan-010",
+    "type": "OVERDUE_FOLLOWUP",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-10"
+  },
+  {
+    "id": "task-011",
+    "customer_id": "customer-011",
+    "loan_id": "loan-011",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-11"
+  },
+  {
+    "id": "task-012",
+    "customer_id": "customer-012",
+    "loan_id": "loan-012",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-12"
+  },
+  {
+    "id": "task-013",
+    "customer_id": "customer-013",
+    "loan_id": "loan-013",
+    "type": "OVERDUE_FOLLOWUP",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-13"
+  },
+  {
+    "id": "task-014",
+    "customer_id": "customer-014",
+    "loan_id": "loan-014",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-14"
+  },
+  {
+    "id": "task-015",
+    "customer_id": "customer-015",
+    "loan_id": "loan-015",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-15"
+  },
+  {
+    "id": "task-016",
+    "customer_id": "customer-016",
+    "loan_id": "loan-016",
+    "type": "OVERDUE_FOLLOWUP",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-16"
+  },
+  {
+    "id": "task-017",
+    "customer_id": "customer-017",
+    "loan_id": "loan-017",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-17"
+  },
+  {
+    "id": "task-018",
+    "customer_id": "customer-018",
+    "loan_id": "loan-018",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-18"
+  },
+  {
+    "id": "task-019",
+    "customer_id": "customer-019",
+    "loan_id": "loan-019",
+    "type": "OVERDUE_FOLLOWUP",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-19"
+  },
+  {
+    "id": "task-020",
+    "customer_id": "customer-020",
+    "loan_id": "loan-020",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-20"
+  },
+  {
+    "id": "task-021",
+    "customer_id": "customer-021",
+    "loan_id": "loan-021",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-21"
+  },
+  {
+    "id": "task-022",
+    "customer_id": "customer-022",
+    "loan_id": "loan-022",
+    "type": "OVERDUE_FOLLOWUP",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-22"
+  },
+  {
+    "id": "task-023",
+    "customer_id": "customer-023",
+    "loan_id": "loan-023",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-23"
+  },
+  {
+    "id": "task-024",
+    "customer_id": "customer-024",
+    "loan_id": "loan-024",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-24"
+  },
+  {
+    "id": "task-025",
+    "customer_id": "customer-025",
+    "loan_id": "loan-025",
+    "type": "OVERDUE_FOLLOWUP",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-25"
+  },
+  {
+    "id": "task-026",
+    "customer_id": "customer-026",
+    "loan_id": "loan-026",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-26"
+  },
+  {
+    "id": "task-027",
+    "customer_id": "customer-027",
+    "loan_id": "loan-027",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-27"
+  },
+  {
+    "id": "task-028",
+    "customer_id": "customer-028",
+    "loan_id": "loan-028",
+    "type": "OVERDUE_FOLLOWUP",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-28"
+  },
+  {
+    "id": "task-029",
+    "customer_id": "customer-029",
+    "loan_id": "loan-029",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-29"
+  },
+  {
+    "id": "task-030",
+    "customer_id": "customer-030",
+    "loan_id": "loan-030",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-30"
+  },
+  {
+    "id": "task-031",
+    "customer_id": "customer-031",
+    "loan_id": "loan-031",
+    "type": "OVERDUE_FOLLOWUP",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-31"
+  },
+  {
+    "id": "task-032",
+    "customer_id": "customer-032",
+    "loan_id": "loan-032",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-32"
+  },
+  {
+    "id": "task-033",
+    "customer_id": "customer-033",
+    "loan_id": "loan-033",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-33"
+  },
+  {
+    "id": "task-034",
+    "customer_id": "customer-034",
+    "loan_id": "loan-034",
+    "type": "OVERDUE_FOLLOWUP",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-34"
+  },
+  {
+    "id": "task-035",
+    "customer_id": "customer-035",
+    "loan_id": "loan-035",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-35"
+  },
+  {
+    "id": "task-036",
+    "customer_id": "customer-036",
+    "loan_id": "loan-036",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-36"
+  },
+  {
+    "id": "task-037",
+    "customer_id": "customer-037",
+    "loan_id": "loan-037",
+    "type": "OVERDUE_FOLLOWUP",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-37"
+  },
+  {
+    "id": "task-038",
+    "customer_id": "customer-038",
+    "loan_id": "loan-038",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-38"
+  },
+  {
+    "id": "task-039",
+    "customer_id": "customer-039",
+    "loan_id": "loan-039",
+    "type": "UPCOMING_PAYMENT",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-39"
+  },
+  {
+    "id": "task-040",
+    "customer_id": "customer-040",
+    "loan_id": "loan-040",
+    "type": "OVERDUE_FOLLOWUP",
+    "due_at": "2026-12-17",
+    "state": "OPEN",
+    "dedup_key": "task-dedup-40"
+  }
+]
